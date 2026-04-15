@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>To Do App</title>
+  </head>
+  <body>
+    <div class="background-glow">
+      <div class="glow-1"></div>
+      <div class="glow-2"></div>
+    </div>
+
+    <h1>Mis tareas</h1>
+
+    <div class="input-section">
+      <input id="input" type="text" placeholder="Escribe una nueva tarea..." />
+      <button id="btn">Agregar</button>
+    </div>
+
+    <div class="container">
+      <div class="column">
+        <h2>Pendientes</h2>
+        <ul id="list" class="task-list"></ul>
+      </div>
+      <div class="column">
+        <h2>En proceso</h2>
+        <ul id="list-progress" class="task-list"></ul>
+      </div>
+      <div class="column">
+        <h2>Terminadas</h2>
+        <ul id="list-done" class="task-list"></ul>
+      </div>
+    </div>
+  </body>
+  <script src="app.js"></script>
+</html>
